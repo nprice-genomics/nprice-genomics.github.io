@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Nicholas Price, PhD</title>
+<style>
+/* VOICE: calm, scientific personal homepage
+   IDEA: a landscape photograph as the cover; each link opens its own dark page
+   PICTURE: background.jpg, a valley opening onto the sea, on the cover
+   COLOUR and TYPE: white type on the photo; inside, dark pages with white text, turquoise headings and links, light-blue subheadings
+   LAYOUT: cover with links; About, Research and Contact as separate pages chosen by the address (#about etc.) */
+:root{--bg:#0b1724;--bg2:#112233;--ink:#eef3f7;--muted:#a9bccd;--line:#24384b;--teal:#3fd3c6;--sky:#8fcaff}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--ink);overflow-x:clip;background:var(--bg)}
+a{color:var(--teal)}
+a:hover{color:#7fe8de}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.page{min-height:100vh;min-height:100svh;padding:0 max(5vw,16px) 56px;background:radial-gradient(ellipse 80% 50% at 50% 0%,#14304a 0%,var(--bg) 70%)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:24px 0;max-width:920px;margin:0 auto;border-bottom:1px solid var(--line)}
+.bar .name{color:#fff;text-decoration:none;font-size:clamp(18px,2vw,22px);letter-spacing:.18em;text-transform:uppercase}
+.bar .name span{text-transform:none}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.bar nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:4px 0;border-bottom:2px solid transparent}
+.bar nav a:hover,.bar nav a:focus-visible{color:var(--teal);outline:none}
+.bar nav a[aria-current]{color:var(--teal);border-bottom-color:var(--teal)}
+.panel{max-width:920px;margin:0 auto;padding:clamp(36px,6vw,64px) 0 0}
+.panel h2{font-size:16px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--teal);margin-bottom:26px}
+.panel h2.next{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+h3{font-size:19px;line-height:1.3;color:var(--sky);margin-bottom:6px}
+p+p{margin-top:14px}
+.lead{font-size:clamp(19px,2.1vw,23px);line-height:1.5;color:#fff}
+.qs{margin:14px 0 20px;padding-left:1.6em}.qs li{padding:6px 0 6px 6px}.qs li::marker{color:var(--teal);font-weight:800}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 44px}
+.themes div{padding-top:16px;border-top:2px solid var(--teal)}.themes p{font-size:16px;color:var(--ink)}
+.themes i{color:#fff}
+.jobs{list-style:none}
+.jobs li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.jobs li:first-child{border-top:0;padding-top:0}
+.jobs .when{color:var(--sky);font-size:15px;white-space:nowrap;padding-top:2px}
+.jobs .what b{display:block;color:#fff}.jobs .what span{color:var(--muted);font-size:15px}
+.contact{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px 24px}
+.contact dt{color:var(--sky)}.contact dd{overflow-wrap:anywhere}
+.back{display:inline-block;margin-top:44px;font-size:14px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+@media(max-width:640px){.themes{grid-template-columns:minmax(0,1fr)}.jobs li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.contact{grid-template-columns:minmax(0,1fr);gap:2px}.contact dd{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="bar">
+    <a class="name" href="index.html">Nicholas Price, <span>PhD</span></a>
+    <nav aria-label="Pages">
+      <a href="cv.pdf">CV</a>
+      <a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Publications</a>
+      <a href="research.html">Research</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="https://www.linkedin.com/in/nicholas-price-71405758/">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/nprice-genomics">GitHub</a>
+    </nav>
+  </header>
+  <div class="panel">
+    <h2>About</h2>
+    <p class="lead">I am a bioinformatician with a background in molecular evolution, comparative genomics and population genetics.</p>
+  <p>My research focuses on three questions:</p>
+  <ol class="qs">
+    <li>What mechanisms drive the expansion and contraction of gene families and genome size, how do these changes affect phenotype, and how are they shaped by selection?</li>
+    <li>What is the genetic basis of plant adaptation to new environments, and how can this knowledge guide the development of stress-resilient crops?</li>
+    <li>Which sites in genic and non-genic regions of the genome are functionally important, and how can their function be predicted and classified? For example, the identification of functional LIR motifs that mediate selective autophagy.</li>
+  </ol>
+  <p>I am currently a Research Scientist at the Agricultural Research Institute (ARI) in Nicosia, Cyprus. Over more than ten years of postdoctoral and research-scientist work, I have analysed large and diverse datasets, including genomes, transcriptomes, methylomes and population-scale sequencing data, to address these questions.</p>
+  <p>I have also worked directly with industry as bioinformatics advisor to Hopsteiner, a commercial hop breeding company. I hold a PhD in Biology from the University of Houston and an MSc in Bioinformatics from De Montfort University.</p>
+    <h2 class="next">Experience</h2>
+    <ul class="jobs">
+    <li><span class="when">2023 – present</span><div class="what"><b>Research Scientist</b>Agricultural Research Institute (ARI), Division of Plant Improvement, Nicosia, Cyprus<br><span>Epigenetic markers of yield in cowpea; candidate loci for yield in barley crosses.</span></div></li>
+    <li><span class="when">2020 – 2023</span><div class="what"><b>Bioinformatics Advisor, Hopsteiner &amp; Postdoctoral Fellow</b>University of Cyprus, Nicosia (industry–academic joint appointment)<br><span>Haplotype-resolved hop genome assembly and pangenome; evolution of selective autophagy genes.</span></div></li>
+    <li><span class="when">2015 – 2020</span><div class="what"><b>Postdoctoral Research Scientist</b>Department of Agricultural Biology, Colorado State University, Fort Collins, CO, USA<br><span>Genetics of local adaptation to climate in <i>Arabidopsis thaliana</i>; winter and spring <i>Brassica napus</i>.</span></div></li>
+    <li><span class="when">2009 – 2014</span><div class="what"><b>PhD, Biology</b>University of Houston, Houston, TX, USA</div></li>
+    <li><span class="when">2005 – 2006</span><div class="what"><b>MSc, Bioinformatics</b>De Montfort University, Leicester, UK</div></li>
+  </ul>
+    <a class="back" href="index.html">← Home</a>
+  </div>
+</main>
+</body>
+</html>

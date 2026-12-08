@@ -4,179 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nicholas Price, PhD</title>
-<meta name="description" content="Nicholas Price, computational biologist: gene and genome evolution, functional annotation and the genetic basis of adaptation in wild and crop species.">
+<meta name="description" content="Nicholas Price, bioinformatician: genome evolution, functional annotation, environmental adaptation and agriculture.">
 <style>
 /* VOICE: calm, scientific personal homepage
-   IDEA: a landscape photograph as the cover, a quiet academic page beneath
-   PICTURE: background.jpg, a valley opening onto the sea
-   COLOUR and TYPE: sea-blue and white over the photo; ink on white below; wide-spaced capitals for headings
-   LAYOUT: full-screen cover with link buttons, then About, Research, Experience, Publications, Contact */
-:root{--navy:#103460;--blue:#1f5c9e;--ink:#1d232b;--muted:#5b6470;--line:#d9dee5;--paper:#fff;--tint:#f3f6f9;
-  --btn:rgba(16,52,96,.82);--btn-hover:rgba(10,36,70,.95)}
+   IDEA: a landscape photograph as the cover; each link opens its own dark page
+   PICTURE: background.jpg, a valley opening onto the sea, on the cover
+   COLOUR and TYPE: white type on the photo; inside, dark pages with white text, turquoise headings and links, light-blue subheadings
+   LAYOUT: cover with links; About, Research and Contact as separate pages chosen by the address (#about etc.) */
+:root{--bg:#0b1724;--bg2:#112233;--ink:#eef3f7;--muted:#a9bccd;--line:#24384b;--teal:#3fd3c6;--sky:#8fcaff}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
-a{color:var(--blue)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
+body{font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--ink);overflow-x:clip;background:var(--bg)}
+a{color:var(--teal)}
+a:hover{color:#7fe8de}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-<style>
 .cover{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#fff;
   background:#2d6fb8 url("background.jpg") center/cover}
 .cover header{padding:clamp(20px,3vw,32px) clamp(16px,2vw,24px)}
-.cover h1{font-weight:400;font-size:clamp(22px,3vw,32px);letter-spacing:.2em;text-transform:uppercase}
-.cover .fields{margin-top:clamp(12px,2vh,22px);font-size:clamp(11px,1.2vw,16px);letter-spacing:.28em;text-transform:uppercase}
+.cover h1{font-weight:400;font-size:clamp(24px,3.2vw,36px);letter-spacing:.2em;text-transform:uppercase}
+.cover .fields{margin-top:clamp(12px,2vh,22px);font-size:clamp(12px,1.35vw,18px);font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.cover .avail{margin-top:clamp(14px,2.2vh,24px)}
+.cover .avail a{color:#fff;text-decoration:none;font-size:clamp(12px,1.2vw,16px);font-weight:700;letter-spacing:.12em;
+  text-shadow:0 1px 3px rgba(0,30,70,.7);border-bottom:2px solid transparent;padding-bottom:2px}
+.cover .avail a:hover,.cover .avail a:focus-visible{border-bottom-color:#fff;outline:none}
+.cover .avail i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3fd3c6;margin-right:10px;vertical-align:1px;
+  box-shadow:0 0 0 3px rgba(63,211,198,.3),0 1px 3px rgba(0,30,70,.6)}
 .cover h1,.cover .fields{text-shadow:0 1px 3px rgba(0,30,70,.5)}
-.cover nav{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px 16px 64px}
-.cover nav a{display:inline-block;background:var(--btn);backdrop-filter:blur(3px);color:#fff;text-decoration:none;
-  font-size:clamp(13px,1.3vw,17px);font-weight:600;letter-spacing:.42em;text-transform:uppercase;
-  padding:18px 18px 18px calc(28px + .42em);transition:background .2s}
-.cover nav a:hover,.cover nav a:focus-visible{background:var(--btn-hover);outline:none}
-.cover nav a:focus-visible{box-shadow:0 0 0 3px #fff}
+.cover nav{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px 16px 64px}
+.cover nav{background:radial-gradient(ellipse 30% 40% at 50% 50%,rgba(5,25,50,.32),rgba(5,25,50,0))}
+.cover nav a{display:inline-block;color:#fff;text-decoration:none;
+  font-size:clamp(16px,1.6vw,21px);font-weight:800;letter-spacing:.36em;text-transform:uppercase;line-height:1.2;
+  padding:8px 2px 6px calc(2px + .36em);border-bottom:2px solid transparent;
+  text-shadow:0 1px 2px rgba(0,20,45,.9),0 0 14px rgba(0,20,45,.7);transition:border-color .2s}
+.cover nav a:hover,.cover nav a:focus-visible{border-bottom-color:#fff;outline:none}
+
 </style>
-<section class="cover" id="top">
+</head>
+<body>
+<section class="cover">
   <header>
     <h1>Nicholas Price, <span style="text-transform:none">PhD</span></h1>
-    <p class="fields">Genome evolution | Local adaptation | Agriculture | Functional annotation</p>
+    <p class="fields">Genome evolution | Functional annotation | Environmental adaptation | Agriculture</p>
+    <p class="avail"><a target="_blank" rel="noopener" href="contact.html"><i aria-hidden="true"></i>Available for fully remote work · full-time or project-based</a></p>
   </header>
   <nav aria-label="Main links">
-    <a href="cv.pdf">Curriculum Vitae</a>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Google Scholar</a>
-    <a href="https://github.com/nprice-genomics">GitHub</a>
-    <a href="https://www.linkedin.com/in/nicholas-price-71405758/">LinkedIn</a>
-    <a href="#contact">Contact</a>
+    <a target="_blank" rel="noopener" href="cv.pdf">Curriculum Vitae</a>
+    <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Publications</a>
+    <a target="_blank" rel="noopener" href="research.html">Research</a>
+    <a target="_blank" rel="noopener" href="about.html">About</a>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nicholas-price-71405758/">LinkedIn</a>
+    <a target="_blank" rel="noopener" href="contact.html">Contact</a>
+    <a target="_blank" rel="noopener" href="https://github.com/nprice-genomics">GitHub</a>
   </nav>
 </section>
-
-<style>
-main{max-width:880px;margin:0 auto;padding:0 max(5vw,18px)}
-main section{padding:clamp(44px,6vw,72px) 0;border-bottom:1px solid var(--line)}
-main section:last-child{border-bottom:0}
-h2{font-size:15px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--navy);margin-bottom:24px}
-h3{font-size:19px;line-height:1.3;color:var(--navy);margin-bottom:6px}
-p+p{margin-top:14px}
-.lead{font-size:clamp(18px,2vw,21px);line-height:1.55}
-</style>
-<main>
-
-<section id="about">
-  <h2>About</h2>
-  <p class="lead">I am a computational biologist working on gene and genome evolution, functional annotation and the genetic basis of adaptation in wild and crop species.</p>
-  <p>I am a Research Scientist at the Agricultural Research Institute (ARI) in Nicosia, Cyprus. Over more than ten years of postdoctoral and research-scientist work, I have analysed genomes, transcriptomes, methylomes and population-scale sequencing data to link genotype to climate and agronomic traits, using QTL mapping, GWAS, selection scans, genome assembly, pangenome construction, comparative genomics and sequence-based prediction of protein function.</p>
-  <p>I have also worked directly with industry, as bioinformatics advisor to Hopsteiner, a commercial hop breeding company. I hold a PhD in Biology from the University of Houston and an MSc in Bioinformatics from De Montfort University.</p>
-</section>
-
-<style>
-.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
-.themes div{padding-top:14px;border-top:3px solid var(--blue)}
-.themes p{color:var(--ink);font-size:16px}
-@media(max-width:640px){.themes{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="research">
-  <h2>Research</h2>
-  <div class="themes">
-    <div>
-      <h3>Gene and genome evolution</h3>
-      <p>How mutation, selection and drift have shaped eukaryotic genomes, with an emphasis on plants: from functional constraint at synonymous sites and the evolution of robustness in microRNA precursors to selection across domesticated and feral lineages.</p>
-    </div>
-    <div>
-      <h3>Local adaptation</h3>
-      <p>The genetic basis of plant adaptation to different environments, combining population genomics, selection scans and fitness QTL, as in my work on climate adaptation in <i>Arabidopsis thaliana</i>.</p>
-    </div>
-    <div>
-      <h3>Agriculture</h3>
-      <p>The genetic architecture of polygenic traits such as yield: multi-environment barley trials, epigenetic markers of yield in cowpea, and genome assembly and pangenome analysis of hop with industry partners.</p>
-    </div>
-    <div>
-      <h3>Functional annotation</h3>
-      <p>Classifying functionally important genomic regions and predicting protein function from sequence, using comparative and population genomics, including the detection of functional LIR motifs in selective autophagy.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.jobs{list-style:none}
-.jobs li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
-.jobs li:first-child{border-top:0;padding-top:0}
-.jobs .when{color:var(--muted);font-size:15px;white-space:nowrap;padding-top:2px}
-.jobs .what b{display:block;color:var(--navy)}
-.jobs .what span{color:var(--muted);font-size:15px}
-@media(max-width:600px){.jobs li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="experience">
-  <h2>Experience</h2>
-  <ul class="jobs">
-    <li><span class="when">2023 – present</span><div class="what"><b>Research Scientist</b>Agricultural Research Institute (ARI), Division of Plant Improvement, Nicosia, Cyprus<br><span>Epigenetic markers of yield in cowpea; candidate loci for yield in barley crosses.</span></div></li>
-    <li><span class="when">2020 – 2023</span><div class="what"><b>Bioinformatics Advisor, Hopsteiner &amp; Postdoctoral Fellow</b>University of Cyprus, Nicosia (industry–academic joint appointment)<br><span>Haplotype-resolved hop genome assembly and pangenome; evolution of selective autophagy genes.</span></div></li>
-    <li><span class="when">2015 – 2020</span><div class="what"><b>Postdoctoral Research Scientist</b>Department of Agricultural Biology, Colorado State University, Fort Collins, CO, USA<br><span>Genetics of local adaptation to climate in <i>Arabidopsis thaliana</i>; winter and spring <i>Brassica napus</i>.</span></div></li>
-    <li><span class="when">2009 – 2014</span><div class="what"><b>PhD, Biology</b>University of Houston, Houston, TX, USA</div></li>
-    <li><span class="when">2005 – 2006</span><div class="what"><b>MSc, Bioinformatics</b>De Montfort University, Leicester, UK</div></li>
-  </ul>
-</section>
-
-<style>
-.pubs{padding-left:1.4em}
-.pubs li{padding:7px 0 7px 4px;font-size:16px}
-.pubs li::marker{color:var(--muted)}
-.pubs b{font-weight:700}
-.pubs i{color:var(--navy)}
-.sub{font-size:16px;color:var(--muted);margin:-10px 0 20px}
-h4{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px}
-</style>
-<section id="publications">
-  <h2>Publications</h2>
-  <p class="sub">Full and current list on <a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-  <h4>Peer-reviewed articles</h4>
-  <ol class="pubs" reversed>
-    <li>Kale SM, Gundlach H, Gericke O, Kamal N, Almeida A, Pitra N, <b>Price N</b>, Haberer G, Lux T, Krsticevic F, et al. 2026. Extensive variation between chromosomes of North American and European hop. <i>Nature Communications</i> 17:4110.</li>
-    <li>Chatzichristofi A, Sagris V, Pallaris A, Eftychiou M, Kalvari I, <b>Price N</b>, Theodosiou T, Iliopoulos I, Nezis IP, Promponas VJ. 2023. LIRcentral: a manually curated online database of experimentally validated functional LIR motifs. <i>Autophagy</i> 19:3189–3200.</li>
-    <li>Woods P, <b>Price N</b>, Matthews P, McKay JK. 2022. Genome-wide polymorphism and genic selection in feral and domesticated lineages of <i>Cannabis sativa</i>. <i>G3 (Bethesda)</i> 13.</li>
-    <li><b>Price N</b>, Lopez L, Platts AE, Lasky JR. 2020. In the presence of population structure: from genomics to candidate genes underlying local adaptation. <i>Ecology and Evolution</i> 10:1889–1904.</li>
-    <li>Monroe JG, Powell T, <b>Price N</b>, Mullen J, Howard A, Evans K, Lovell J, McKay JK. 2018. Drought adaptation in <i>Arabidopsis thaliana</i> by extensive genetic loss-of-function. <i>eLife</i> 7.</li>
-    <li><b>Price N</b>, Moyers BT, Lopez L, Lasky JR, Monroe JG, Mullen JL, Oakley CG, Lin J, Ågren J, Schrider DR, et al. 2018. Combining population genomics and fitness QTLs to identify the genetics of local adaptation in <i>Arabidopsis thaliana</i>. <i>PNAS</i> 115:5028–5033.</li>
-    <li>Fletcher RS, Herrmann D, Mullen JL, Li Q, Schrider DR, <b>Price N</b>, Lin J, Grogan K, Kern A, McKay JK. 2016. Identification of polymorphisms associated with drought adaptation QTL in <i>Brassica napus</i> by resequencing. <i>G3 (Bethesda)</i> 6:793–803.</li>
-    <li><b>Price N</b>, Graur D. 2016. Are synonymous sites in primates and rodents functionally constrained? <i>Journal of Molecular Evolution</i> 82:51–64.</li>
-    <li>Graur D, Zheng Y, <b>Price N</b>, Azevedo RB, Zufall RA, Elhaik E. 2013. On the immortality of television sets: “function” in the human genome according to the evolution-free gospel of ENCODE. <i>Genome Biology and Evolution</i> 5:578–590.</li>
-    <li><b>Price N</b>, Cartwright RA, Sabath N, Graur D, Azevedo RB. 2011. Neutral evolution of robustness in <i>Drosophila</i> microRNA precursors. <i>Molecular Biology and Evolution</i> 28:2115–2123.</li>
-    <li>Sabath N, <b>Price N</b>, Graur D. 2009. A potentially novel overlapping gene in the genomes of Israeli acute paralysis virus and its relatives. <i>Virology Journal</i> 6:144.</li>
-  </ol>
-  <h4>In preparation</h4>
-  <ul class="pubs">
-    <li><b>Price N</b>, Promponas VJ. A multi-evidence scanner for functional LIR motifs in the human proteome.</li>
-    <li><b>Price N</b>, Omirou M, Fasoula D. Multi-environment barley trials in the Mediterranean reveal a row-type × temperature interaction in grain yield.</li>
-    <li><b>Price N</b>, Gouzelou SE, Christofidou E, Omirou M, Fasoula D. Integrating signatures of selection with multi-environment trait data in dryland barley breeding germplasm highlights flowering-time genes.</li>
-  </ul>
-</section>
-
-<style>
-.contact{display:grid;grid-template-columns:8em minmax(0,1fr);gap:10px 24px;font-size:17px}
-.contact dt{color:var(--muted)}
-.contact dd{overflow-wrap:anywhere}
-@media(max-width:520px){.contact{grid-template-columns:minmax(0,1fr);gap:2px}.contact dd{margin-bottom:12px}}
-</style>
-<section id="contact">
-  <h2>Contact</h2>
-  <dl class="contact">
-    <dt>Email</dt><dd><a href="mailto:price4890@gmail.com">price4890@gmail.com</a></dd>
-    <dt>Location</dt><dd>Nicosia, Cyprus · dual US / EU citizen</dd>
-    <dt>ORCID</dt><dd><a href="https://orcid.org/0000-0001-6672-2952">0000-0001-6672-2952</a></dd>
-    <dt>Scholar</dt><dd><a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Google Scholar profile</a></dd>
-    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nicholas-price-71405758/">nicholas-price-71405758</a></dd>
-    <dt>GitHub</dt><dd><a href="https://github.com/nprice-genomics">nprice-genomics</a></dd>
-  </dl>
-</section>
-
-</main>
-
-<style>
-footer{background:var(--navy);color:#cfdbe8;text-align:center;padding:26px 16px;font-size:14px;letter-spacing:.08em}
-footer a{color:#fff}
-</style>
-<footer>© 2026 Nicholas Price · <a href="#top">Back to top</a></footer>
-
 </body>
 </html>

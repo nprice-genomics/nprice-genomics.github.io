@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Nicholas Price, PhD</title>
+<style>
+/* VOICE: calm, scientific personal homepage
+   IDEA: a landscape photograph as the cover; each link opens its own dark page
+   PICTURE: background.jpg, a valley opening onto the sea, on the cover
+   COLOUR and TYPE: white type on the photo; inside, dark pages with white text, turquoise headings and links, light-blue subheadings
+   LAYOUT: cover with links; About, Research and Contact as separate pages chosen by the address (#about etc.) */
+:root{--bg:#0b1724;--bg2:#112233;--ink:#eef3f7;--muted:#a9bccd;--line:#24384b;--teal:#3fd3c6;--sky:#8fcaff}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:var(--ink);overflow-x:clip;background:var(--bg)}
+a{color:var(--teal)}
+a:hover{color:#7fe8de}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.page{min-height:100vh;min-height:100svh;padding:0 max(5vw,16px) 56px;background:radial-gradient(ellipse 80% 50% at 50% 0%,#14304a 0%,var(--bg) 70%)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:24px 0;max-width:920px;margin:0 auto;border-bottom:1px solid var(--line)}
+.bar .name{color:#fff;text-decoration:none;font-size:clamp(18px,2vw,22px);letter-spacing:.18em;text-transform:uppercase}
+.bar .name span{text-transform:none}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.bar nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:4px 0;border-bottom:2px solid transparent}
+.bar nav a:hover,.bar nav a:focus-visible{color:var(--teal);outline:none}
+.bar nav a[aria-current]{color:var(--teal);border-bottom-color:var(--teal)}
+.panel{max-width:920px;margin:0 auto;padding:clamp(36px,6vw,64px) 0 0}
+.panel h2{font-size:16px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--teal);margin-bottom:26px}
+.panel h2.next{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+h3{font-size:19px;line-height:1.3;color:var(--sky);margin-bottom:6px}
+p+p{margin-top:14px}
+.lead{font-size:clamp(19px,2.1vw,23px);line-height:1.5;color:#fff}
+.qs{margin:14px 0 20px;padding-left:1.6em}.qs li{padding:6px 0 6px 6px}.qs li::marker{color:var(--teal);font-weight:800}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 44px}
+.themes div{padding-top:16px;border-top:2px solid var(--teal)}.themes p{font-size:16px;color:var(--ink)}
+.themes i{color:#fff}
+.jobs{list-style:none}
+.jobs li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.jobs li:first-child{border-top:0;padding-top:0}
+.jobs .when{color:var(--sky);font-size:15px;white-space:nowrap;padding-top:2px}
+.jobs .what b{display:block;color:#fff}.jobs .what span{color:var(--muted);font-size:15px}
+ .availability{margin-bottom:40px;padding:22px 26px;border-left:3px solid var(--teal);background:rgba(63,211,198,.07)}
+.availability b{color:#fff}
+.contact{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px 24px}
+.contact dt{color:var(--sky)}.contact dd{overflow-wrap:anywhere}
+.back{display:inline-block;margin-top:44px;font-size:14px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+@media(max-width:640px){.themes{grid-template-columns:minmax(0,1fr)}.jobs li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.contact{grid-template-columns:minmax(0,1fr);gap:2px}.contact dd{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="bar">
+    <a class="name" href="index.html">Nicholas Price, <span>PhD</span></a>
+    <nav aria-label="Pages">
+      <a href="cv.pdf">CV</a>
+      <a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Publications</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a>
+      <a href="https://www.linkedin.com/in/nicholas-price-71405758/">LinkedIn</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="https://github.com/nprice-genomics">GitHub</a>
+    </nav>
+  </header>
+  <div class="panel">
+    <h2>Contact</h2>
+    <div class="availability">
+      <h3>Availability</h3>
+      <p>I am available for <b>fully remote</b> work, either <b>full-time</b> or on a <b>project basis</b> (contract or consulting). As a dual US / EU citizen, I can work in either market without visa sponsorship.</p>
+      <p>I can help with genome assembly and annotation, population and quantitative genetics (GWAS, QTL mapping, selection scans), comparative genomics, transcriptomic and epigenomic analysis, and sequence-based prediction of protein function. The best way to reach me is by email.</p>
+    </div>
+    <dl class="contact">
+    <dt>Email</dt><dd><a href="mailto:price4890@gmail.com">price4890@gmail.com</a></dd>
+    <dt>Location</dt><dd>Nicosia, Cyprus · dual US / EU citizen</dd>
+    <dt>ORCID</dt><dd><a href="https://orcid.org/0000-0001-6672-2952">0000-0001-6672-2952</a></dd>
+    <dt>Scholar</dt><dd><a href="https://scholar.google.com/citations?user=f9z_uMEAAAAJ&amp;hl=en">Google Scholar profile</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nicholas-price-71405758/">nicholas-price-71405758</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/nprice-genomics">nprice-genomics</a></dd>
+  </dl>
+    <a class="back" href="index.html">← Home</a>
+  </div>
+</main>
+</body>
+</html>
